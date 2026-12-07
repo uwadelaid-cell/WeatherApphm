@@ -17,7 +17,7 @@ a {
 }
 
 .search-form-input {
-  background:solid #f9f7fe;
+  background: #f9f7fe;
   border:none;
   border-radius: 6px;
   width: 80%;
@@ -29,7 +29,7 @@ a {
 
 header {
   border-bottom: 1px solid #f9f7fe;
-  padding-bottom:  0 0 30px 0;
+  padding: 0 0 30px 0;
 }
 
 .search-form-button {
@@ -74,6 +74,10 @@ main {
 .weather-app-icon {
 
 
+  width: 88px;
+  height: 88px;
+}
+.weather-app-icon img {
   width: 88px;
   height: 88px;
 }
