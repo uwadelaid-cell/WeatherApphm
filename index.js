@@ -42,7 +42,7 @@ function formatDate(date) {
 
 
 function searchCity(city) {
-  let apiKey = "eb02t3abb9553b34oaef2f3ba7b44563";
+  let apiKey = "b2a5adcct04b33178913oc335f405433";
   let apiUrl = `https://api.shecodes.io/weather/v1/current?query=${city}&key=${apiKey}`;
   axios.get(apiUrl).then(refreshWeather);
 }
